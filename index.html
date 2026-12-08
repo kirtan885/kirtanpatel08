@@ -752,6 +752,13 @@
   }
   @media (max-width: 768px) { .hero-photo-wrap { display: none; } }
 
+  @media (max-width: 400px) {
+    .contact-inner { grid-template-columns: minmax(0, 1fr); }
+    .contact-left h2 { font-size: clamp(1.875rem, 9.4vw, 2.5rem); }
+    .contact-link > div:first-child { min-width: 0; }
+    .cl-value { overflow-wrap: anywhere; }
+  }
+
   /* CURSOR BLINK */
   .cursor { animation: blink 1s step-end infinite; }
   @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
@@ -1190,22 +1197,26 @@
   }
 
   // Enable scroll reveals only after every target is registered.
-  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const main = document.querySelector('main');
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1 });
+  try {
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const main = document.querySelector('main');
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
 
-    main.querySelectorAll('.project-card').forEach((card, i) => {
-      card.style.transitionDelay = `${i * 0.1}s`;
-    });
-    main.querySelectorAll('.fade-up').forEach(target => observer.observe(target));
-    main.classList.add('reveal-ready');
+      main.querySelectorAll('.project-card').forEach((card, i) => {
+        card.style.transitionDelay = `${i * 0.1}s`;
+      });
+      main.querySelectorAll('.fade-up').forEach(target => observer.observe(target));
+      main.classList.add('reveal-ready');
+    }
+  } catch (error) {
+    // Keep the rest of the page interactive if animation setup fails.
   }
 
   // Save Contact (vCard) — works on phone & desktop
