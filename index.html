@@ -4,10 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kirtan Patel — Embedded Systems &amp; Software</title>
-<meta name="description" content="Kirtan Patel, BS–MS Information Technology student at DA-IICT, exploring embedded systems, PCB design and full-stack software development.">
+<meta name="description" content="Kirtan Patel, BS–MS Information Technology student at DA-IICT. Explore ESP32 firmware, PCB design, and full-stack software projects.">
+<link rel="canonical" href="https://kirtan885.github.io/kirtanpatel08/">
 <meta property="og:title" content="Kirtan Patel — Embedded Systems &amp; Software">
-<meta property="og:description" content="Explore my hardware, firmware and full-stack engineering projects.">
+<meta property="og:description" content="Explore Kirtan Patel’s portfolio of ESP32 firmware, PCB designs, and full-stack software projects.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://kirtan885.github.io/kirtanpatel08/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -615,15 +619,17 @@
   }
 
   /* ANIMATIONS */
-  .fade-up {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.7s ease, transform 0.7s ease;
-  }
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal-ready .fade-up:not(.visible) {
+      opacity: 0;
+      transform: translateY(30px);
+    }
 
-  .fade-up.visible {
-    opacity: 1;
-    transform: translateY(0);
+    .reveal-ready .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
   }
 
   /* MOBILE NAV */
@@ -750,8 +756,7 @@
   .cursor { animation: blink 1s step-end infinite; }
   @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
 </style>
-<noscript><style>.fade-up { opacity: 1; transform: none; }</style></noscript>
-<style>@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .fade-up { opacity: 1; transform: none; transition: none; } .cursor, .hero-scroll { animation: none; } }</style>
+<style>@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .fade-up { transition: none; } .cursor, .hero-scroll { animation: none; } }</style>
 </head>
 <body>
 
@@ -1184,25 +1189,24 @@
     });
   }
 
-  // Fade-up Animation
-  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(el => {
-      if (el.isIntersecting) {
-        el.target.classList.add('visible');
-      }
+  // Enable scroll reveals only after every target is registered.
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const main = document.querySelector('main');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    main.querySelectorAll('.project-card').forEach((card, i) => {
+      card.style.transitionDelay = `${i * 0.1}s`;
     });
-  }, { threshold: 0.1 });
-
-  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
-  } else {
-    document.querySelectorAll('.fade-up').forEach(el => el.classList.add('visible'));
+    main.querySelectorAll('.fade-up').forEach(target => observer.observe(target));
+    main.classList.add('reveal-ready');
   }
-
-  // Stagger project cards
-  document.querySelectorAll('.project-card').forEach((card, i) => {
-    card.style.transitionDelay = `${i * 0.1}s`;
-  });
 
   // Save Contact (vCard) — works on phone & desktop
   const saveContactBtn = document.getElementById('saveContactBtn');
