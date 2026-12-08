@@ -3,7 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kirtan Patel — Embedded Systems</title>
+<title>Kirtan Patel — Embedded Systems &amp; Software</title>
+<meta name="description" content="Kirtan Patel, BS–MS Information Technology student at DA-IICT, exploring embedded systems, PCB design and full-stack software development.">
+<meta property="og:title" content="Kirtan Patel — Embedded Systems &amp; Software">
+<meta property="og:description" content="Explore my hardware, firmware and full-stack engineering projects.">
+<meta property="og:type" content="website">
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -740,6 +744,8 @@
   .cursor { animation: blink 1s step-end infinite; }
   @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
 </style>
+<noscript><style>.fade-up { opacity: 1; transform: none; }</style></noscript>
+<style>@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .fade-up { opacity: 1; transform: none; transition: none; } .cursor, .hero-scroll { animation: none; } }</style>
 </head>
 <body>
 
@@ -747,7 +753,7 @@
 <nav>
   <a class="nav-logo" href="#">KP_PORTFOLIO</a>
 
-  <div class="mobile-menu-btn" id="menuBtn">☰</div>
+  <button type="button" class="mobile-menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-controls="navLinks" aria-expanded="false">☰</button>
 
   <ul class="nav-links" id="navLinks">
     <li><a href="#about">About</a></li>
@@ -761,7 +767,7 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-grid-bg"></div>
-  <div class="hero-photo-wrap"><img class="hero-photo" src="PASTE_YOUR_BASE64_IMAGE_DATA_URI_HERE" alt="Kirtan Patel" /></div>
+  <!-- Profile photo intentionally omitted until an approved image is available. -->
 
   <!-- Circuit SVG decoration -->
   <svg class="hero-circuit" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" fill="none">
@@ -795,7 +801,7 @@
 
   <p class="hero-tagline">
     <strong>"The cost of intelligence is loneliness."</strong><br>
-    Building circuits, writing firmware, designing PCBs —<br>where hardware meets human curiosity.
+    Building circuits, writing firmware, designing PCBs and software —<br>where hardware meets human curiosity.
   </p>
 
   <div class="hero-cta">
@@ -807,19 +813,20 @@
   </div>
 
   <div class="social-bar">
-    <a href="https://www.instagram.com/_kirtan_patel_8/" target="_blank" class="social-btn">
+    <a href="https://github.com/kirtan885" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub ↗</a>
+    <a href="https://www.instagram.com/_kirtan_patel_8/" target="_blank" rel="noopener noreferrer" class="social-btn">
       <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
       @_kirtan_patel_8
     </a>
-    <a href="https://www.instagram.com/kirtanpatel_8/" target="_blank" class="social-btn">
+    <a href="https://www.instagram.com/kirtanpatel_8/" target="_blank" rel="noopener noreferrer" class="social-btn">
       <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
       @kirtanpatel_8
     </a>
-    <a href="https://www.linkedin.com/in/kirtan-patel-477b4b280/" target="_blank" class="social-btn">
+    <a href="https://www.linkedin.com/in/kirtan-patel-477b4b280/" target="_blank" rel="noopener noreferrer" class="social-btn">
       <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
       LinkedIn
     </a>
-    <a href="https://discord.com/users/ether1235" target="_blank" class="social-btn">
+    <a href="https://discord.com/users/ether1235" target="_blank" rel="noopener noreferrer" class="social-btn">
       <svg viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.032.056a19.99 19.99 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.201 13.201 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
       ether1235
     </a>
@@ -835,7 +842,7 @@
     <div class="about-text fade-up">
       <h2>Hardware<br><em>meets</em><br>curiosity.</h2>
       <p>I'm Kirtan Patel — an embedded systems enthusiast fascinated by the intersection of low-level hardware and intelligent software. I design PCBs, write firmware, and build things that blink, buzz, and interact with the real world.</p>
-      <p>From LED cubes to ESP32 projects, I'm constantly learning by building. I believe the best way to understand how things work is to build them from scratch.</p>
+      <p>From LED cubes to ESP32 projects and full-stack applications, I'm constantly learning by building. I am pursuing a BS–MS in Information Technology at DA-IICT, Gandhinagar (2026–present). I believe the best way to understand how things work is to build them from scratch.</p>
     </div>
     <div class="about-stats fade-up">
       <div class="stat-card">
@@ -864,7 +871,7 @@
   <div class="projects-grid">
 
     <a href="https://github.com/kirtan885/RGB-CUBE-8X8X8"
-   target="_blank"
+   target="_blank" rel="noopener noreferrer"
    class="project-card fade-up"
    style="text-decoration: none; color: inherit; display: block;">
 
@@ -900,7 +907,6 @@
         <span class="tag">MQTT</span>
         <span class="tag">Firmware</span>
       </div>
-      <div class="project-arrow">↗</div>
     </div>
 
     <div class="project-card fade-up">
@@ -914,10 +920,9 @@
         <span class="tag">Gerber</span>
         <span class="tag">SMD</span>
       </div>
-      <div class="project-arrow">↗</div>
     </div>
 
-    <a href="https://github.com/kirtan885/ESP32-Smart-Home-Controller" target="_blank" class="project-card fade-up" style="text-decoration: none; color: inherit; display: block;">
+    <a href="https://github.com/kirtan885/ESP32-Smart-Home-Controller" target="_blank" rel="noopener noreferrer" class="project-card fade-up" style="text-decoration: none; color: inherit; display: block;">
       <div class="project-num">PROJECT_04</div>
       <span class="project-icon">🏠</span>
       <h3>ESP32 Smart Home Controller</h3>
@@ -932,6 +937,44 @@
       <div class="project-arrow">↗</div>
     </a>
 
+    <a href="https://kura-electronics.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-card fade-up" style="text-decoration: none; color: inherit; display: block;">
+      <div class="project-num">PROJECT_05</div>
+      <span class="project-icon">🛒</span>
+      <h3>Kura Electronics</h3>
+      <p>A deployed electronics e-commerce demo with a storefront, admin portal, backend API, PostgreSQL database and Razorpay test-mode checkout.</p>
+      <div class="project-tags">
+        <span class="tag tag-accent">Next.js</span>
+        <span class="tag">NestJS</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">Prisma</span>
+        <span class="tag">Razorpay</span>
+      </div>
+      <div class="project-arrow">↗</div>
+    </a>
+    <a href="https://github.com/kirtan885/ProbotsCatalog" target="_blank" rel="noopener noreferrer" class="project-card fade-up" style="text-decoration: none; color: inherit; display: block;">
+      <div class="project-num">PROJECT_06</div>
+      <span class="project-icon">📊</span>
+      <h3>Probots Catalog Extractor</h3>
+      <p>A catalog extraction project for collecting and organising electronics product information into structured data.</p>
+      <div class="project-tags">
+        <span class="tag tag-accent">Web Scraping</span>
+        <span class="tag">JSON</span>
+        <span class="tag">CSV</span>
+      </div>
+      <div class="project-arrow">↗</div>
+    </a>
+    <div class="project-card fade-up">
+      <div class="project-num">PROJECT_07</div>
+      <span class="project-icon">⌨️</span>
+      <h3>Custom Split Keyboard — In Development</h3>
+      <p>An experimental handwired split mechanical keyboard. Starting with a 4×4 switch matrix, RP2040 development board and OLED display before building the full split prototype.</p>
+      <div class="project-tags">
+        <span class="tag tag-accent">RP2040</span>
+        <span class="tag">Matrix Scanning</span>
+        <span class="tag">OLED</span>
+        <span class="tag">Prototyping</span>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -944,8 +987,8 @@
       <ul class="skill-list">
         <li>C / C++</li>
         <li>Python</li>
-        <li>Assembly (AVR)</li>
-        <li>HTML / CSS</li>
+        <li>Assembly (AVR / ARM basics)</li>
+        <li>HTML / CSS / JavaScript</li>
       </ul>
     </div>
     <div class="skill-group">
@@ -953,7 +996,7 @@
       <ul class="skill-list">
         <li>ESP32 / ESP8266</li>
         <li>Arduino (AVR)</li>
-        <li>Raspberry Pi</li>
+        <li>Raspberry Pi / RP2040</li>
         <li>STM32</li>
       </ul>
     </div>
@@ -982,6 +1025,9 @@
         <li>VS Code / PlatformIO</li>
         <li>Oscilloscope</li>
         <li>Multimeter / Logic Analyzer</li>
+        <li>Next.js / NestJS / Prisma</li>
+        <li>PostgreSQL / Vercel / Render</li>
+        <li>Docker (learning)</li>
       </ul>
     </div>
   </div>
@@ -1010,21 +1056,21 @@
         </div>
         <div class="cl-arrow">↗</div>
       </a>
-      <a href="https://www.linkedin.com/in/kirtan-patel-477b4b280/" target="_blank" class="contact-link">
+      <a href="https://www.linkedin.com/in/kirtan-patel-477b4b280/" target="_blank" rel="noopener noreferrer" class="contact-link">
         <div>
           <div class="cl-label">LinkedIn</div>
           <div class="cl-value">kirtan-patel-477b4b280</div>
         </div>
         <div class="cl-arrow">↗</div>
       </a>
-      <a href="https://www.instagram.com/_kirtan_patel_8/" target="_blank" class="contact-link">
+      <a href="https://www.instagram.com/_kirtan_patel_8/" target="_blank" rel="noopener noreferrer" class="contact-link">
         <div>
           <div class="cl-label">Instagram</div>
           <div class="cl-value">@_kirtan_patel_8 · @kirtanpatel_8</div>
         </div>
         <div class="cl-arrow">↗</div>
       </a>
-      <a href="https://discord.com/users/ether1235" target="_blank" class="contact-link">
+      <a href="https://discord.com/users/ether1235" target="_blank" rel="noopener noreferrer" class="contact-link">
         <div>
           <div class="cl-label">Discord</div>
           <div class="cl-value">ether1235</div>
@@ -1072,11 +1118,14 @@
 
 <!-- FOOTER -->
 <footer>
-  <p>© 2025 Kirtan Patel — All rights reserved</p>
+  <p>© <span id="copyrightYear">2026</span> Kirtan Patel — All rights reserved</p>
   <p>Built with HTML · CSS · JS · Hosted on GitHub Pages</p>
 </footer>
 
 <script>
+  const copyrightYear = document.getElementById("copyrightYear");
+  if (copyrightYear) copyrightYear.textContent = new Date().getFullYear();
+
   // Mobile Menu
   const menuBtn = document.getElementById('menuBtn');
   const navLinks = document.getElementById('navLinks');
@@ -1084,6 +1133,7 @@
   if (menuBtn && navLinks) {
     menuBtn.addEventListener('click', () => {
       navLinks.classList.toggle('active');
+      menuBtn.setAttribute('aria-expanded', String(navLinks.classList.contains('active')));
       menuBtn.textContent = navLinks.classList.contains('active') ? '✕' : '☰';
     });
 
@@ -1091,12 +1141,14 @@
     document.querySelectorAll('.nav-links a').forEach(link => {
       link.addEventListener('click', () => {
         navLinks.classList.remove('active');
+        menuBtn.setAttribute('aria-expanded', 'false');
         menuBtn.textContent = '☰';
       });
     });
   }
 
   // Fade-up Animation
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(el => {
       if (el.isIntersecting) {
@@ -1106,6 +1158,9 @@
   }, { threshold: 0.1 });
 
   document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  } else {
+    document.querySelectorAll('.fade-up').forEach(el => el.classList.add('visible'));
+  }
 
   // Stagger project cards
   document.querySelectorAll('.project-card').forEach((card, i) => {
