@@ -878,18 +878,16 @@
     <div class="project-num">PROJECT_01</div>
     <span class="project-icon">🎲</span>
 
-    <h3>LED Cube</h3>
+    <h3>8×8×8 RGB LED Cube</h3>
 
     <p>
-        A 3D matrix of LEDs controlled by multiplexing logic.
-        Custom PCB, handwired assembly, and firmware to render
-        animations and patterns in volumetric space.
+        An RGB LED cube under development, using an Arduino-controlled 74HC595 shift register and transistor-based LED drivers. The eight-channel prototype is designed to validate the architecture before scaling to 512 RGB LEDs.
     </p>
 
     <div class="project-tags">
         <span class="tag tag-accent">Arduino</span>
         <span class="tag">C++</span>
-        <span class="tag">PCB Design</span>
+        <span class="tag">74HC595</span>
         <span class="tag">Multiplexing</span>
     </div>
 
@@ -900,11 +898,11 @@
       <div class="project-num">PROJECT_02</div>
       <span class="project-icon">📡</span>
       <h3>ESP32 IoT Projects</h3>
-      <p>Wi-Fi and Bluetooth enabled embedded applications — sensor nodes, wireless data logging, and remote control systems built around the ESP32 microcontroller.</p>
+      <p>Experimental embedded applications exploring wireless communication, peripheral interfacing and remote device control using ESP32 microcontrollers.</p>
       <div class="project-tags">
         <span class="tag tag-accent">ESP32</span>
         <span class="tag">Wi-Fi</span>
-        <span class="tag">MQTT</span>
+        <span class="tag">BLE</span>
         <span class="tag">Firmware</span>
       </div>
     </div>
@@ -913,12 +911,12 @@
       <div class="project-num">PROJECT_03</div>
       <span class="project-icon">🔌</span>
       <h3>Custom PCB Designs</h3>
-      <p>Schematic capture to Gerber files — designed functional PCBs for various embedded applications using KiCad, including breakout boards and custom shields.</p>
+      <p>Exploring end-to-end PCB development using KiCad, including schematic capture, component selection, footprint assignment, board routing and manufacturing file generation.</p>
       <div class="project-tags">
         <span class="tag tag-accent">KiCad</span>
-        <span class="tag">EDA</span>
+        <span class="tag">Schematic</span>
+        <span class="tag">PCB Layout</span>
         <span class="tag">Gerber</span>
-        <span class="tag">SMD</span>
       </div>
     </div>
 
@@ -926,11 +924,11 @@
       <div class="project-num">PROJECT_04</div>
       <span class="project-icon">🏠</span>
       <h3>ESP32 Smart Home Controller</h3>
-      <p>A dual ESP32 based smart home controller with an OLED dashboard, 4×4 matrix keypad, and WiFi-driven HTTP relay server. One ESP32 handles input/display, the other toggles relays and reports live status over a simple REST-style API.</p>
+      <p>A distributed dual-ESP32 system featuring a 4×4 matrix keypad, SSD1306 OLED dashboard and four-channel relay control. Uses HTTP communication over Wi-Fi for remote switching and live status feedback.</p>
       <div class="project-tags">
         <span class="tag tag-accent">ESP32</span>
-        <span class="tag">WiFi / HTTP</span>
-        <span class="tag">OLED (SSD1306)</span>
+        <span class="tag">HTTP</span>
+        <span class="tag">OLED</span>
         <span class="tag">Relay Control</span>
         <span class="tag">Keypad</span>
       </div>
@@ -941,7 +939,7 @@
       <div class="project-num">PROJECT_05</div>
       <span class="project-icon">🛒</span>
       <h3>Kura Electronics</h3>
-      <p>A deployed electronics e-commerce demo with a storefront, admin portal, backend API, PostgreSQL database and Razorpay test-mode checkout.</p>
+      <p>A deployed full-stack e-commerce prototype with separate storefront, administration portal and backend API. Features catalog management, inventory, checkout, order tracking and Razorpay test-mode payment integration.</p>
       <div class="project-tags">
         <span class="tag tag-accent">Next.js</span>
         <span class="tag">NestJS</span>
@@ -955,11 +953,12 @@
       <div class="project-num">PROJECT_06</div>
       <span class="project-icon">📊</span>
       <h3>Probots Catalog Extractor</h3>
-      <p>A catalog extraction project for collecting and organising electronics product information into structured data.</p>
+      <p>A Python desktop application for category-wise product extraction, configurable data collection, resumable scraping and structured catalog storage. Supports SQLite, JSON, CSV and Excel exports.</p>
       <div class="project-tags">
-        <span class="tag tag-accent">Web Scraping</span>
-        <span class="tag">JSON</span>
-        <span class="tag">CSV</span>
+        <span class="tag tag-accent">Python</span>
+        <span class="tag">Tkinter</span>
+        <span class="tag">Playwright</span>
+        <span class="tag">SQLite</span>
       </div>
       <div class="project-arrow">↗</div>
     </a>
@@ -967,12 +966,12 @@
       <div class="project-num">PROJECT_07</div>
       <span class="project-icon">⌨️</span>
       <h3>Custom Split Keyboard — In Development</h3>
-      <p>An experimental handwired split mechanical keyboard. Starting with a 4×4 switch matrix, RP2040 development board and OLED display before building the full split prototype.</p>
+      <p>A handwired split mechanical keyboard under development using RP2040 microcontrollers and a custom 3D-printed enclosure. Initial prototyping focuses on 4×4 matrix scanning and OLED interfacing.</p>
       <div class="project-tags">
         <span class="tag tag-accent">RP2040</span>
         <span class="tag">Matrix Scanning</span>
         <span class="tag">OLED</span>
-        <span class="tag">Prototyping</span>
+        <span class="tag">3D Printing</span>
       </div>
     </div>
   </div>
